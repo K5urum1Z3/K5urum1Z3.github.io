@@ -62,8 +62,7 @@ a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
 .page__content .empty-note { color:var(--muted); font-size:12px; margin:0; padding:17px 21px; }
 .education-entry { display:flex; gap:17px; padding:22px; align-items:start; }
 .education-entry + .education-entry { border-top:1px solid #f0e9ea; }
-.school-mark { display:flex; align-items:center; justify-content:center; flex:0 0 48px; height:48px; border:1px solid #d9b9c2; border-radius:50%; color:var(--wine); background:#fcf3f5; font-family:Georgia,serif; font-weight:bold; font-size:11px; }
-.school-mark--muted { color:#8b703f; border-color:#dfd2bb; background:#faf7f0; }
+.school-emblem { display:block; flex:0 0 56px; width:56px; height:56px; object-fit:contain; background:#fff; border-radius:50%; }
 .education-copy { min-width:0; }
 .page__content .education-copy h3 { margin:0 0 5px; font-size:15px; color:#342631; line-height:1.4; }
 .page__content .education-copy p { font-size:12px; margin:0; line-height:1.7; color:#756e74; }

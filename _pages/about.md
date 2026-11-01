@@ -24,7 +24,6 @@ redirect_from:
 
 <section class="content-card" id="-news" aria-labelledby="news-title">
   <h2 class="card-title" id="news-title"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
-  <div class="timeline-row"><time datetime="2026-05">May 2026</time><p><span class="entry-label">Research</span> My first paper has been submitted to TCSVT. 🎉</p></div>
 </section>
 
 <section class="content-card" id="-publications" aria-labelledby="publications-title">
@@ -39,8 +38,8 @@ redirect_from:
 
 <section class="content-card" id="-educations" aria-labelledby="education-title">
   <h2 class="card-title" id="education-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
-  <div class="education-entry"><div class="school-mark" aria-hidden="true">SJTU</div><div class="education-copy"><h3>Shanghai Jiao Tong University</h3><p>Ph.D. student · Department of Electronic Engineering</p><span class="education-date">2026 – Present</span></div></div>
-  <div class="education-entry"><div class="school-mark school-mark--muted" aria-hidden="true">HFUT</div><div class="education-copy"><h3>Hefei University of Technology</h3><p>Bachelor's degree · Information and Computational Science<br>School of Mathematics</p><span class="education-date">2022 – 2026</span></div></div>
+  <div class="education-entry"><img class="school-emblem" src="images/sjtu-emblem.jpg" alt="Shanghai Jiao Tong University emblem" width="56" height="56" loading="lazy"><div class="education-copy"><h3>Shanghai Jiao Tong University</h3><p>Ph.D. student · Department of Electronic Engineering</p><span class="education-date">2026 – Present</span></div></div>
+  <div class="education-entry"><img class="school-emblem" src="images/hfut-emblem.jpg" alt="Hefei University of Technology emblem" width="56" height="56" loading="lazy"><div class="education-copy"><h3>Hefei University of Technology</h3><p>Bachelor's degree · Information and Computational Science<br>School of Mathematics</p><span class="education-date">2022 – 2026</span></div></div>
 </section>
 
 <section class="content-card" id="-internships" aria-labelledby="internships-title">
