@@ -8,40 +8,43 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<section class="content-card about-card" id="about-me" aria-labelledby="about-title">
+  <div class="section-eyebrow"><span class="eyebrow-line"></span> RESEARCH &amp; BEYOND</div>
+  <h2 id="about-title" class="about-title">About Me<span class="title-period">.</span></h2>
+  <p>I am a first-year <strong>Ph.D. student (2026 cohort)</strong> in the Department of Electronic Engineering at <strong class="accent">Shanghai Jiao Tong University (SJTU)</strong>. I received my bachelor's degree in Information and Computational Science from the School of Mathematics, Hefei University of Technology (HFUT) in 2026.</p>
+  <p>With a background in mathematics and computational science, I am particularly interested in understanding visual intelligence from the perspective of representation, structure, and dynamics. My research interests include <strong class="accent">3D Vision, Representation Learning, Generative Models, and World Models</strong>.</p>
+  <p>I am passionate about developing principled and efficient representations for 3D data, and exploring how mathematical modeling, learning-based methods, and generative intelligence can be combined to better perceive, reconstruct, edit, and simulate the physical world.</p>
+  <div class="personal-interests" role="group" aria-label="Outside research">
+    <span class="personal-interests__label">Outside research</span>
+    <span class="interest"><i class="fas fa-headphones" aria-hidden="true"></i> G.E.M.</span>
+    <span class="interest"><i class="fas fa-basketball-ball" aria-hidden="true"></i> Basketball</span>
+    <span class="interest interest--kurumi"><i class="fas fa-clock" aria-hidden="true"></i> Kurumi Tokisaki <span class="interest__series">· Date A Live</span></span>
+  </div>
+</section>
 
-<span class='anchor' id='about-me'></span>
+<section class="content-card" id="-news" aria-labelledby="news-title">
+  <h2 class="card-title" id="news-title"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
+  <div class="timeline-row"><time datetime="2026-05">May 2026</time><p><span class="entry-label">Research</span> My first paper has been submitted to TCSVT. 🎉</p></div>
+</section>
 
-I am a first-year Ph.D. student (2026 cohort) in the Department of Electronic Engineering at Shanghai Jiao Tong University (SJTU). I received my bachelor's degree in Information and Computational Science from the School of Mathematics, Hefei University of Technology (HFUT) in 2026.
+<section class="content-card" id="-publications" aria-labelledby="publications-title">
+  <h2 class="card-title" id="publications-title"><i class="fas fa-file-alt" aria-hidden="true"></i> Publications</h2>
+  <p class="empty-note">Publication details will be added here.</p>
+</section>
 
-With a background in mathematics and computational science, I am particularly interested in understanding visual intelligence from the perspective of representation, structure, and dynamics. My research interests include 3D Vision, Representation Learning, Generative Models, and World Models. I am passionate about developing principled and efficient representations for 3D data, and exploring how mathematical modeling, learning-based methods, and generative intelligence can be combined to better perceive, reconstruct, edit, and simulate the physical world.
+<section class="content-card" id="-honors-and-awards" aria-labelledby="honors-title">
+  <h2 class="card-title" id="honors-title"><i class="fas fa-award" aria-hidden="true"></i> Honors &amp; Awards</h2>
+  <div class="timeline-row"><time datetime="2024-12">Dec 2024</time><p><strong>Chinese National Scholarship</strong><span class="entry-detail">Top 0.2% nationwide</span></p></div>
+</section>
 
-<div class="personal-interests" role="group" aria-label="Beyond research: my personal interests">
-  <span class="personal-interests__label">Beyond research</span>
-  <span class="interest interest--music"><i class="fas fa-headphones" aria-hidden="true"></i><span>Music · <strong>G.E.M.</strong></span></span>
-  <span class="interest interest--basketball"><i class="fas fa-basketball-ball" aria-hidden="true"></i><span>Basketball</span></span>
-  <span class="interest interest--kurumi" aria-label="Anime: Kurumi Tokisaki from Date A Live"><i class="fas fa-clock" aria-hidden="true"></i><span><strong>Kurumi Tokisaki</strong><span class="interest__series"> · Date A Live</span></span></span>
-</div>
+<section class="content-card" id="-educations" aria-labelledby="education-title">
+  <h2 class="card-title" id="education-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
+  <div class="education-entry"><div class="school-mark" aria-hidden="true">SJTU</div><div class="education-copy"><h3>Shanghai Jiao Tong University</h3><p>Ph.D. student · Department of Electronic Engineering</p><span class="education-date">2026 – Present</span></div></div>
+  <div class="education-entry"><div class="school-mark school-mark--muted" aria-hidden="true">HFUT</div><div class="education-copy"><h3>Hefei University of Technology</h3><p>Bachelor's degree · Information and Computational Science<br>School of Mathematics</p><span class="education-date">2022 – 2026</span></div></div>
+</section>
 
-
-# 🔥 News
-- *2026.5*: &nbsp;🎉🎉 My first paper has been submitted to TCSVT.
-
-
-
-# 📝 Publications 
-
-# 🎖 Honors and Awards
-- *2024.12*: &nbsp; Chinese National Scholarship, Top 0.2% Nationwide
-
-
-# 📖 Educations
-- *2026 - Present*, Ph.D. student, Department of Electronic Engineering, Shanghai Jiao Tong University.
-- *2022 - 2026*, Bachelor's degree in Information and Computational Science, School of Mathematics, Hefei University of Technology.
-
-<h1 id="-internships">💼 Internships</h1>
+<section class="content-card" id="-internships" aria-labelledby="internships-title">
+  <h2 class="card-title" id="internships-title"><i class="fas fa-briefcase" aria-hidden="true"></i> Internships</h2>
+  <p class="empty-note">Updates will be added here.</p>
+</section>
+<footer class="page-note">Junjie Zhao <span aria-hidden="true">·</span> Research, music &amp; a little curiosity.</footer>
