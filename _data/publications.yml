@@ -1,0 +1,68 @@
+- id: codecap-bench
+  selected: true
+  title: "CodeCap-Bench: Can Code Serve as a Good Video Caption?"
+  authors:
+    - Jiafu Tang
+    - Yifan Xu
+    - Eric Tang
+    - Junjie Zhao
+    - Shipeng Luo
+    - Te Sun
+    - Haoxuan Hu
+    - Yiyan Ji
+    - Xinlong Chen
+    - Zihao Wang
+    - Yang Shi
+    - Yuanxing Zhang
+    - Pengfei Wan
+    - Jiaheng Liu
+  year: 2026
+  paper: https://arxiv.org/abs/2610.37341
+  links:
+    - label: Project Page
+      url: https://codecap-bench.github.io/
+    - label: Code
+      url: https://github.com/kevin236-max/CodeCap-Bench
+    - label: Dataset
+      url: https://huggingface.co/datasets/kevintank/CodeCap-Dataset
+  figure: /images/publications/codecap-bench.png
+  figure_alt: Comparison of natural-language and executable-code captions for a seat-selection video
+  figure_width: 720
+  figure_height: 480
+
+- id: data-world
+  selected: false
+  title: "Data World: Scaling Data Environments from Scratch"
+  authors:
+    - Zhanli Li
+    - Zeyuan Xu
+    - Chaoxu Pang
+    - Zeyuan Liu
+    - An-Yang Ji
+    - Te Sun
+    - Kongcheng Zhang
+    - Wenbo Xu
+    - Xubin Yue
+    - Shipeng Luo
+    - Junjie Zhao
+    - Yingfan Hua
+    - Jingqing Ruan
+    - Zhongda Su
+    - Feng Hong
+    - Zhizhao Zeng
+    - Ke Zeng
+    - Xunliang Cai
+    - Han-Jia Ye
+  year: 2026
+  paper: https://arxiv.org/abs/2610.21656
+  links:
+    - label: Project Page
+      url: https://zhanli-li.github.io/Data-World/
+    - label: Code
+      url: https://github.com/Zhanli-Li/Data-World
+    - label: Hugging Face
+      url: https://huggingface.co/collections/Zhanli-Li/dataworld
+  figure: /images/publications/data-world.png
+  figure_alt: Data World pipeline for synthesizing, auditing, and evaluating data-analysis tasks
+  figure_width: 720
+  figure_height: 442

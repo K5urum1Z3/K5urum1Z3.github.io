@@ -1,0 +1,26 @@
+<ul class="publication-list">
+  {% for paper in include.papers %}
+  <li id="{{ paper.id | escape }}" class="publication-entry">
+    <p class="publication-authors">
+      {%- for author in paper.authors -%}
+        {%- if author == site.author.name -%}
+          <strong>{{ author | escape }}</strong>
+        {%- else -%}
+          {{ author | escape }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    <h4 class="publication-title"><a href="{{ paper.paper | escape }}">{{ paper.title | escape }}</a></h4>
+    <div class="publication-resources">
+      <span class="publication-venue">arXiv preprint · {{ paper.year }}</span>
+      {% for resource in paper.links %}
+      <a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>
+      {% endfor %}
+    </div>
+    <img class="publication-figure" src="{{ paper.figure | relative_url }}"
+      alt="{{ paper.figure_alt | escape }}" width="{{ paper.figure_width }}" height="{{ paper.figure_height }}"
+      loading="lazy" decoding="async">
+  </li>
+  {% endfor %}
+</ul>

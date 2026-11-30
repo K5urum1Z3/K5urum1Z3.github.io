@@ -28,7 +28,16 @@ redirect_from:
 
 <section class="content-card" id="-publications" aria-labelledby="publications-title">
   <h2 class="card-title" id="publications-title"><i class="fas fa-file-alt" aria-hidden="true"></i> Publications</h2>
-  <p class="empty-note">Publication details will be added here.</p>
+  <div class="publication-group">
+    <h3>Selected Publications</h3>
+    {% assign selected_papers = site.data.publications | where: "selected", true %}
+    {% include publication-list.html papers=selected_papers %}
+  </div>
+  <div class="publication-group">
+    <h3>Other Publications</h3>
+    {% assign other_papers = site.data.publications | where: "selected", false %}
+    {% include publication-list.html papers=other_papers %}
+  </div>
 </section>
 
 <section class="content-card" id="-honors-and-awards" aria-labelledby="honors-title">
