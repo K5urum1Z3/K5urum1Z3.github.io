@@ -11,7 +11,14 @@
     <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar <span aria-hidden="true">↗</span></a>
     <a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub <span aria-hidden="true">↗</span></a>
   </div>
-  <div class="profile-research"><h2>Research interests</h2><div class="research-tags"><span>3D Vision</span><span>Representation Learning</span><span>Generative Models</span><span>World Models</span></div></div>
+  <div class="profile-research">
+    <h2>Research interests</h2>
+    <div class="research-tags">
+      {% for interest in author.research_interests %}
+      <span>{{ interest | escape }}</span>
+      {% endfor %}
+    </div>
+  </div>
   <p class="profile-motto">{{ author.bio }}</p>
   <div class="profile-signature"><i class="fas fa-clock" aria-hidden="true"></i><span>Passion, with perspective.</span></div>
 </div>

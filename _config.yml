@@ -31,6 +31,11 @@ author:
   bio              : "Driven by passion to go further, guided by reason to understand the world."
   location         : "Shanghai, China"
   employer         : "Shanghai Jiao Tong University"
+  research_interests:
+    - 3D Vision
+    - Multimodal Perception and Understanding
+    - Representation Learning
+    - World Models
   doctoral_training:
     partner_name   : "Shanghai Institute of Semiconductor Innovation"
     partner_short  : "SISI"
