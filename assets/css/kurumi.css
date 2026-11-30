@@ -1,43 +1,54 @@
-/* Kurumi palette: ink, oxblood, antique gold. */
-:root { --ink:#242027; --muted:#756e74; --wine:#842b41; --gold:#ae8950; --line:#e8dfe1; --paper:#fff; }
+/* Kurumi palette: burgundy, rose, and antique gold. */
+:root {
+    --ink: #2d2027;
+    --muted: #74616a;
+    --wine: #842640;
+    --deep-wine: #531a2d;
+    --gold: #ae8950;
+    --line: #ead8df;
+    --paper: #fffcfd;
+    --profile-rule: #ffffff30;
+}
 html { scroll-behavior:smooth; scroll-padding-top:90px; }
-body { margin:0; color:var(--ink); font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:#f4f1f2; background-image:radial-gradient(ellipse at 5% 10%,#eee4e6,transparent 48%); min-height:100vh; }
+body { margin:0; color:var(--ink); font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:#f8eff2; background-image:radial-gradient(ellipse at 5% 10%,#ecd8e0,transparent 48%); min-height:100vh; }
 body:before { display:none; }
 * { box-sizing:border-box; }
 a { color:var(--wine); }
 a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
-.site-header { position:sticky; top:0; z-index:30; background:rgba(33,28,32,.98); border-bottom:2px solid #9a7742; box-shadow:0 3px 20px #211c2010; }
+.site-header { position:sticky; top:0; z-index:30; background:var(--deep-wine); border-bottom:2px solid #a77d4d; box-shadow:0 3px 20px #531a2d18; }
 .site-navigation { max-width:1160px; margin:auto; padding:0 24px; display:flex; align-items:center; gap:40px; min-height:66px; }
 .site-brand { color:#fff8ee; font-weight:750; font-size:20px; white-space:nowrap; text-decoration:none; letter-spacing:-.5px; }
 .site-brand span { color:#caa465; }
 .site-links { display:flex; gap:25px; overflow-x:auto; scrollbar-width:thin; }
-.site-links a { color:#d8d0d5; font-size:12px; font-weight:600; white-space:nowrap; text-decoration:none; padding:21px 0 18px; border-bottom:2px solid transparent; }
+.site-links a { color:#f1dce4; font-size:12px; font-weight:600; white-space:nowrap; text-decoration:none; padding:21px 0 18px; border-bottom:2px solid transparent; }
 .site-links a:hover,.site-links a:focus-visible { color:#ecd5aa; border-bottom-color:var(--gold); }
 #main { display:grid; grid-template-columns:264px minmax(0,1fr); gap:28px; max-width:1160px; margin:28px auto 48px; padding:0 24px; animation:none; }
 #main:after,#main:before { display:none; }
 #main .sidebar { width:auto; float:none; padding:0; margin:0; position:sticky; top:96px; align-self:start; transform:none; }
 #main .page { width:auto; float:none; padding:0; min-width:0; }
 #main .page .page__inner-wrap,#main .page .page__content { float:none; width:100%; padding:0; background:none; border:0; box-shadow:none; }
-.profile-card { padding:27px 23px 20px; border:1px solid #45343b; border-radius:16px; background:linear-gradient(155deg,#2c242a,#1d1a1f 65%); color:#e9e0e3; box-shadow:0 8px 24px #271b2410; text-align:center; }
+.profile-card { padding:27px 23px 20px; border:1px solid #70263e; border-radius:16px; background:linear-gradient(155deg,#70263e,#411425 78%); color:#f4e4e9; box-shadow:0 8px 24px #531a2d20; text-align:center; }
 .portrait-ring { width:156px; height:156px; margin:0 auto 18px; padding:6px; border:1px solid #a5824d; border-radius:50%; position:relative; }
 .portrait-ring:after { content:""; position:absolute; inset:-5px; border:1px dashed #b2905d60; border-radius:50%; pointer-events:none; }
 .portrait-ring img { display:block; width:100%; height:100%; object-fit:cover; border-radius:50%; }
 .sidebar .profile-name { color:#fff7ee; font-size:25px; line-height:1.25; letter-spacing:-.7px; margin:0 0 8px; }
-.sidebar .profile-role { font-size:13px; margin:0 0 9px; color:#d4c9ce; }
-.profile-role span { color:#dbb982; }
-.sidebar .profile-location { color:#bfb3bc; font-size:12px; margin:0 0 21px; }
+.sidebar .profile-role { font-size:13px; margin:0 0 5px; color:#f2dde6; }
+.profile-role span { color:#efd0a1; }
+.sidebar .profile-advisor { font-size:12px; margin:0 0 5px; color:#e8cdd8; }
+.profile-advisor a { color:#fff5eb; text-underline-offset:3px; }
+.sidebar .profile-location { color:#e8cdd8; font-size:12px; margin:0 0 21px; }
 .profile-location i { color:#c49b5a; margin-right:6px; }
 .profile-links { display:grid; gap:7px; text-align:left; }
-.profile-links a { display:flex; align-items:center; gap:10px; padding:6px 11px; color:#e6dfe2; text-decoration:none; border:1px solid #4c3b44; background:#ffffff04; border-radius:7px; font-size:12px; }
-.profile-links a:hover { background:#71304355; border-color:#ac8251; color:#fff; }
+.profile-links a { display:flex; align-items:center; gap:10px; padding:6px 11px; color:#f4e4e9; text-decoration:none; border:1px solid var(--profile-rule); background:#ffffff0a; border-radius:7px; font-size:12px; }
+.profile-links a:hover { background:#ffffff1a; border-color:#ac8251; color:#fff; }
 .profile-links i { color:#c4a06c; width:16px; text-align:center; }
-.profile-links a span { margin-left:auto; color:#927d87; }
-.profile-research { text-align:left; margin-top:23px; padding-top:18px; border-top:1px solid #4a3941; }
-.sidebar .profile-research h2 { font-size:10px; text-transform:uppercase; letter-spacing:1.4px; font-weight:600; color:#bca88e; margin:0 0 12px; }
+.profile-links a span { margin-left:auto; color:#d7aebc; }
+.profile-research { text-align:left; margin-top:23px; padding-top:18px; border-top:1px solid var(--profile-rule); }
+.sidebar .profile-research h2 { font-size:10px; text-transform:uppercase; letter-spacing:1.4px; font-weight:600; color:#e2c598; margin:0 0 12px; }
 .research-tags { display:flex; flex-wrap:wrap; gap:7px; }
-.research-tags span { padding:3px 7px; background:#91415a20; border:1px solid #67404f; border-radius:5px; color:#e5c4ce; font-size:10px; line-height:1.5; }
-.sidebar .profile-motto { text-align:left; font-size:11px; color:#bcb0b7; margin:21px 0 16px; line-height:1.7; }
-.profile-signature { display:flex; gap:8px; align-items:center; color:#bc9a65; font-size:10px; border-top:1px solid #4a3941; padding-top:14px; text-align:left; }
+.research-tags span { padding:3px 7px; background:#ffffff0e; border:1px solid var(--profile-rule); border-radius:5px; color:#f1d4de; font-size:10px; line-height:1.5; }
+.sidebar .profile-motto { text-align:left; font-size:11px; color:#e2c8d3; margin:21px 0 16px; line-height:1.7; }
+.profile-signature { display:flex; gap:8px; align-items:center; color:#e2c598; font-size:10px; border-top:1px solid var(--profile-rule); padding-top:14px; text-align:left; }
 .content-card { background:var(--paper); border:1px solid var(--line); border-radius:13px; margin:0 0 18px; box-shadow:0 3px 12px #40203004; overflow:hidden; scroll-margin-top:88px; }
 .about-card { padding:28px 30px 25px; border-top:3px solid var(--wine); }
 .section-eyebrow { display:flex; align-items:center; gap:9px; color:#9a7a4b; font-size:9px; font-weight:650; letter-spacing:2px; margin:0 0 9px; }
@@ -52,7 +63,7 @@ a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
 .interest { display:inline-flex; align-items:center; gap:6px; padding:3px 9px; border-radius:5px; background:#f6f2ed; border:1px solid #eaddc8; color:#755d3f; }
 .interest--kurumi { color:#87354a; border-color:#e7c9d1; background:#fbf0f3; }
 .interest__series { color:#886d75; }
-.page__content .card-title { font-size:12px; text-transform:uppercase; letter-spacing:1.1px; margin:0; padding:13px 21px; border-bottom:1px solid var(--line); color:#3a2a33; line-height:1.5; }
+.page__content .card-title { font-size:12px; text-transform:uppercase; letter-spacing:1.1px; margin:0; padding:13px 21px; border-bottom:1px solid var(--line); color:#662238; background:#faf0f4; line-height:1.5; }
 .card-title i { color:var(--wine); margin-right:8px; width:15px; text-align:center; }
 .timeline-row { display:grid; grid-template-columns:86px minmax(0,1fr); gap:16px; padding:18px 21px; }
 .timeline-row time { color:#95784e; font-size:11px; font-weight:600; padding-top:3px; }

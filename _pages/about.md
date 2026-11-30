@@ -8,10 +8,12 @@ redirect_from:
   - /about.html
 ---
 
+{% assign doctoral = site.author.doctoral_training %}
 <section class="content-card about-card" id="about-me" aria-labelledby="about-title">
   <div class="section-eyebrow"><span class="eyebrow-line"></span> RESEARCH &amp; BEYOND</div>
   <h2 id="about-title" class="about-title">About Me<span class="title-period">.</span></h2>
-  <p>I am a first-year <strong>Ph.D. student (2026 cohort)</strong> in the Department of Electronic Engineering at <strong class="accent">Shanghai Jiao Tong University (SJTU)</strong>. I received my bachelor's degree in Information and Computational Science from the School of Mathematics, Hefei University of Technology (HFUT) in 2026.</p>
+  <p>I am a first-year <strong>Ph.D. student (2026 cohort)</strong> in the Department of Electronic Engineering at <strong class="accent">Shanghai Jiao Tong University (SJTU)</strong>, in a joint doctoral training program with the <a href="{{ doctoral.partner_url }}">{{ doctoral.partner_name }} ({{ doctoral.partner_short }})</a>. My advisor at SJTU is <a href="{{ doctoral.advisor_url }}">Prof. {{ doctoral.advisor_name }} (<span lang="zh-CN">{{ doctoral.advisor_zh }}</span>)</a>.</p>
+  <p>I received my bachelor's degree in Information and Computational Science from the School of Mathematics, Hefei University of Technology (HFUT) in 2026.</p>
   <p>With a background in mathematics and computational science, I am particularly interested in understanding visual intelligence from the perspective of representation, structure, and dynamics. My research interests include <strong class="accent">3D Vision, Representation Learning, Generative Models, and World Models</strong>.</p>
   <p>I am passionate about developing principled and efficient representations for 3D data, and exploring how mathematical modeling, learning-based methods, and generative intelligence can be combined to better perceive, reconstruct, edit, and simulate the physical world.</p>
   <div class="personal-interests" role="group" aria-label="Outside research">
@@ -47,7 +49,16 @@ redirect_from:
 
 <section class="content-card" id="-educations" aria-labelledby="education-title">
   <h2 class="card-title" id="education-title"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</h2>
-  <div class="education-entry"><img class="school-emblem" src="images/sjtu-emblem.jpg" alt="Shanghai Jiao Tong University emblem" width="56" height="56" loading="lazy"><div class="education-copy"><h3>Shanghai Jiao Tong University</h3><p>Ph.D. student · Department of Electronic Engineering</p><span class="education-date">2026 – Present</span></div></div>
+  <div class="education-entry">
+    <img class="school-emblem" src="images/sjtu-emblem.jpg" alt="Shanghai Jiao Tong University emblem" width="56" height="56" loading="lazy">
+    <div class="education-copy">
+      <h3>Shanghai Jiao Tong University</h3>
+      <p>Ph.D. student · Department of Electronic Engineering</p>
+      <p>Joint doctoral training with the <a href="{{ doctoral.partner_url }}">{{ doctoral.partner_name }} ({{ doctoral.partner_short }})</a></p>
+      <p>SJTU advisor: <a href="{{ doctoral.advisor_url }}">Prof. {{ doctoral.advisor_name }}</a></p>
+      <span class="education-date">2026 – Present</span>
+    </div>
+  </div>
   <div class="education-entry"><img class="school-emblem" src="images/hfut-emblem.jpg" alt="Hefei University of Technology emblem" width="56" height="56" loading="lazy"><div class="education-copy"><h3>Hefei University of Technology</h3><p>Bachelor's degree · Information and Computational Science<br>School of Mathematics</p><span class="education-date">2022 – 2026</span></div></div>
 </section>
 

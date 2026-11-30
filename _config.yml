@@ -31,6 +31,13 @@ author:
   bio              : "Driven by passion to go further, guided by reason to understand the world."
   location         : "Shanghai, China"
   employer         : "Shanghai Jiao Tong University"
+  doctoral_training:
+    partner_name   : "Shanghai Institute of Semiconductor Innovation"
+    partner_short  : "SISI"
+    partner_url    : "https://www.sisi.edu.cn/main.htm"
+    advisor_name   : "Yiling Xu"
+    advisor_zh     : "徐异凌"
+    advisor_url    : "https://icisee.sjtu.edu.cn/jiaoshiml/xuyiling.html"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=fKjm6uMAAAAJ&hl=en"
   email            : "junjiezhao326@mail.hfut.edu.cn"

@@ -1,8 +1,10 @@
 {% assign author = site.author %}
+{% assign doctoral = author.doctoral_training %}
 <div class="profile-card" itemscope itemtype="https://schema.org/Person">
   <div class="portrait-ring"><img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" width="160" height="160"></div>
   <h1 class="profile-name" itemprop="name">{{ author.name }}</h1>
-  <p class="profile-role">Ph.D. Student <span>@ SJTU</span></p>
+  <p class="profile-role">Ph.D. Student <span>· SJTU &amp; {{ doctoral.partner_short }}</span></p>
+  <p class="profile-advisor">SJTU advisor · <a href="{{ doctoral.advisor_url }}">Prof. {{ doctoral.advisor_name }}</a></p>
   <p class="profile-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</p>
   <div class="profile-links" aria-label="Contact links">
     <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email <span aria-hidden="true">↗</span></a>
