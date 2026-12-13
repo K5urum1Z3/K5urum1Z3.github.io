@@ -1,24 +1,16 @@
 {% assign author = site.author %}
-{% assign doctoral = author.doctoral_training %}
-<div class="profile-card" itemscope itemtype="https://schema.org/Person">
-  <div class="portrait-ring"><img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" width="160" height="160"></div>
-  <h1 class="profile-name" itemprop="name">{{ author.name }}</h1>
-  <p class="profile-role">Ph.D. Student <span>· SJTU &amp; {{ doctoral.partner_short }}</span></p>
-  <p class="profile-advisor">SJTU advisor · <a href="{{ doctoral.advisor_url }}">Prof. {{ doctoral.advisor_name }}</a></p>
-  <p class="profile-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</p>
-  <div class="profile-links" aria-label="Contact links">
-    <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email <span aria-hidden="true">↗</span></a>
-    <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar <span aria-hidden="true">↗</span></a>
-    <a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub <span aria-hidden="true">↗</span></a>
+<aside class="profile" itemscope itemtype="https://schema.org/Person" aria-labelledby="profile-name">
+  <div class="portrait">
+    <img src="{{ author.avatar | relative_url }}" itemprop="image" alt="{{ author.name | escape }}" width="180" height="180" fetchpriority="high">
   </div>
-  <div class="profile-research">
-    <h2>Research interests</h2>
-    <div class="research-tags">
-      {% for interest in author.research_interests %}
-      <span>{{ interest | escape }}</span>
-      {% endfor %}
-    </div>
-  </div>
-  <p class="profile-motto">{{ author.bio }}</p>
-  <div class="profile-signature"><i class="fas fa-clock" aria-hidden="true"></i><span>Passion, with perspective.</span></div>
-</div>
+  <h1 id="profile-name" itemprop="name">{{ author.name | escape }}</h1>
+  <p class="profile-role" itemprop="jobTitle">Ph.D. Student</p>
+  <p class="affiliation">SJTU &amp; <a href="{{ author.doctoral_training.partner_url }}">{{ author.doctoral_training.partner_short }}</a></p>
+  <p class="location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i>{{ author.location | escape }}</p>
+  <nav class="socials" aria-label="Contact links">
+    <a href="mailto:{{ author.email }}" aria-label="Email {{ author.name }}" title="Email" itemprop="email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+    <a href="https://github.com/{{ author.github }}" aria-label="GitHub" title="GitHub" itemprop="sameAs"><i class="fab fa-github" aria-hidden="true"></i></a>
+    <a href="{{ author.googlescholar | escape }}" aria-label="Google Scholar" title="Google Scholar" itemprop="sameAs"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+  </nav>
+  <p class="motto">{{ author.bio | escape }}</p>
+</aside>

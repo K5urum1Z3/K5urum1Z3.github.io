@@ -1,26 +1,28 @@
 <ul class="publication-list">
   {% for paper in include.papers %}
-  <li id="{{ paper.id | escape }}" class="publication-entry">
-    <p class="publication-authors">
-      {%- for author in paper.authors -%}
-        {%- if author == site.author.name -%}
-          <strong>{{ author | escape }}</strong>
-        {%- else -%}
-          {{ author | escape }}
-        {%- endif -%}
-        {%- unless forloop.last %}, {% endunless -%}
-      {%- endfor -%}
-    </p>
-    <h4 class="publication-title"><a href="{{ paper.paper | escape }}">{{ paper.title | escape }}</a></h4>
-    <div class="publication-resources">
-      <span class="publication-venue">arXiv preprint · {{ paper.year }}</span>
-      {% for resource in paper.links %}
-      <a href="{{ resource.url | escape }}">{{ resource.label | escape }}</a>
-      {% endfor %}
+  <li id="{{ paper.id | escape }}" class="paper" data-search="{{ paper.title | escape }}">
+    {% if paper.figure %}
+    <a class="figure" href="{{ paper.figure | relative_url }}" aria-label="View full figure for {{ paper.title | escape }}">
+      <img src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_alt | escape }}"
+           width="{{ paper.figure_width }}" height="{{ paper.figure_height }}" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="paper-copy">
+      <h4><a href="{{ paper.paper | escape }}">{{ paper.title | escape }}</a></h4>
+      <p class="authors">
+        {%- for author in paper.authors -%}
+          {%- if author == site.author.name -%}<strong>{{ author | escape }}</strong>
+          {%- else -%}{{ author | escape }}{%- endif -%}
+          {%- unless forloop.last %}, {% endunless -%}
+        {%- endfor -%}
+      </p>
+      <div class="resources">
+        <a href="{{ paper.paper | escape }}"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv · {{ paper.year }}</a>
+        {% for link in paper.links %}
+        <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
+        {% endfor %}
+      </div>
     </div>
-    <img class="publication-figure" src="{{ paper.figure | relative_url }}"
-      alt="{{ paper.figure_alt | escape }}" width="{{ paper.figure_width }}" height="{{ paper.figure_height }}"
-      loading="lazy" decoding="async">
   </li>
   {% endfor %}
 </ul>

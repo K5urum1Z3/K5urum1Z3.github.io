@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="distance" x2="0" y2="1">
+      <stop stop-color="#762137"/>
+      <stop offset=".64" stop-color="#330d20"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#561326"/>
+      <stop offset=".6" stop-color="#1c0b16"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0.24" y2="1">
+      <stop stop-color="#2c0d1a"/>
+      <stop offset="1" stop-color="#110c14"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#distance)" d="M0 130 97 167 132 160 231 207 289 217 440 257 503 280 658 297 748 336 915 306 1028 313 1216 258 1302 247 1423 193 1474 182 1564 128 1600 119V900H0Z"/>
+  <path fill="#521024" opacity=".65" d="M0 208 134 260 230 261 338 313 461 324 701 390 935 424 1219 383 1318 337 1466 307 1600 224V900H0Z"/>
+  <path fill="url(#ridge)" d="M0 342 80 316 165 355 275 370 374 420 486 428 595 487 774 511 895 485 1098 461 1178 423 1277 419 1382 364 1421 370 1485 348 1550 307 1600 290V900H0Z"/>
+  <path fill="#340d1e" d="M0 399 66 417 108 450 191 464 369 542 474 555 632 616 790 636 887 638 1123 559 1258 546 1370 452 1491 443 1600 407V900H0Z"/>
+  <path fill="#250b18" d="M0 519 114 560 208 574 289 617 384 627 493 656 727 724 891 711 1042 683 1211 663 1299 604 1390 594 1456 564 1522 557 1600 515V900H0Z"/>
+  <path fill="url(#night)" d="M0 604 71 633 156 643 243 706 361 722 530 785 605 798 786 843 1134 750 1307 706 1438 639 1508 622 1600 569V900H0Z"/>
+</svg>

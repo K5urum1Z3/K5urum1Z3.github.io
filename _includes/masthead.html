@@ -1,8 +1,42 @@
 <header class="site-header">
   <nav class="site-navigation" aria-label="Main navigation">
-    <a class="site-brand" href="/#about-me" target="_self">Junjie Zhao<span aria-hidden="true">.</span></a>
-    <div class="site-links">
-    {% for link in site.data.navigation.main %}<a href="{{ link.url }}" target="_self">{{ link.title }}</a>{% endfor %}
+    <a class="site-brand" href="#about-me">
+      <svg viewBox="0 0 36 36" width="34" height="34" fill="none" aria-hidden="true">
+        <circle cx="18" cy="18" r="15" stroke="currentColor" stroke-width="2"/>
+        <circle cx="18" cy="18" r="12" stroke="currentColor" stroke-dasharray="1.1 5.183" stroke-width="2"/>
+        <path d="M18 8v10l7 4" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"/>
+        <path d="m9 26 18-16" stroke="#bb873d" stroke-width="1.4"/>
+        <path d="m18 14 3.5 4-3.5 4-3.5-4Z" fill="#bb873d"/>
+      </svg>
+      {{ site.author.name | escape }}
+    </a>
+    <div id="site-links">
+      {% for link in site.data.navigation.main %}
+      <a href="{{ link.url | replace_first: '/#', '#' }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ link.title | escape }}</a>
+      {% endfor %}
+    </div>
+    <div class="nav-actions">
+      <button type="button" id="search-toggle" aria-label="Search this site" aria-haspopup="dialog" aria-controls="site-search" title="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+      <button type="button" id="theme-toggle" aria-label="Switch to dark mode" title="Switch theme">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/></svg>
+      </button>
+      <button type="button" id="menu-toggle" aria-label="Navigation menu" aria-expanded="false" aria-controls="site-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
     </div>
   </nav>
 </header>
+<dialog id="site-search" aria-labelledby="search-title">
+  <div class="search-bar">
+    <h2 id="search-title">Search</h2>
+    <button type="button" id="search-close" aria-label="Close search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <input type="search" id="search-input" aria-label="Search this site" placeholder="Search publications, education, interests…" autocomplete="off" autofocus>
+  <p id="search-status" role="status"></p>
+  <ul id="search-results"></ul>
+</dialog>
