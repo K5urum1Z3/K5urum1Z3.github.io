@@ -45,6 +45,11 @@ redirect_from:
             <li><i class="fas fa-headphones" aria-hidden="true"></i>G.E.M.</li>
             <li><i class="fas fa-basketball-ball" aria-hidden="true"></i>Basketball</li>
             <li><i class="fas fa-clock" aria-hidden="true"></i>Kurumi Tokisaki <span>· Date A Live</span></li>
+            <li class="reading">
+              <i class="fas fa-book-open" aria-hidden="true"></i>
+              <p lang="zh-CN" translate="no"><cite>《斗破苍穹》</cite><cite>《武动乾坤》</cite><cite>《大主宰》</cite></p>
+              <span>Writer · <b lang="zh-CN" translate="no">天蚕土豆</b></span>
+            </li>
           </ul>
         </div>
       </section>

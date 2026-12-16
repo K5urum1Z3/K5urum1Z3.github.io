@@ -286,6 +286,10 @@ button:hover { background: var(--tint); color: var(--accent); }
 }
 .interests div:first-child li::before { content: ""; background: currentColor; width: 6px; height: 6px; top: 9px; transform: rotate(45deg); }
 .interests span { color: #d9bbc4; }
+.reading p { display: flex; flex-wrap: wrap; margin-left: -.5em; }
+.reading cite { font-style: normal; white-space: nowrap; }
+.reading span { display: block; font-size: 13px; }
+.reading b { color: var(--gold); font-weight: 500; }
 
 /* Publications, honors and education */
 .resume { width: min(948px, 91%); margin: 72px auto 90px; }
